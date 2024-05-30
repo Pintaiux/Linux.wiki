@@ -7,6 +7,8 @@
 * [bashtop](https://github.com/aristocratos/bashtop) Resource monitor that shows usage and stats
 * [bpytop](https://github.com/aristocratos/bpytop) Resource monitor that shows usage and stats
 * [btop](https://github.com/aristocratos/btop) Modern and colorful command line resource monitor that shows usage and stats
+* [htop](https://github.com/htop-dev/htop/) Interactive processes viewer
+*
 
 
 

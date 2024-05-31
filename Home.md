@@ -8,8 +8,9 @@
 * [bpytop](https://github.com/aristocratos/bpytop) Resource monitor that shows usage and stats
 * [btop](https://github.com/aristocratos/btop) Modern and colorful command line resource monitor that shows usage and stats
 * [htop](https://github.com/htop-dev/htop/) Interactive processes viewer
-*
-
+* [uptimed](https://github.com/rpodgorny/uptimed) Daemon to track uptimes, especially the high ones
+# [Flightradar24](https://www.flightradar24.com/)
+* [dump1090-mutability](https://github.com/mutability/dump1090) ADS-B Ground Station System for RTL-SDR
 
 
 
